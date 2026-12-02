@@ -1,8 +1,3 @@
-# Cross-Platform-Agent-Harness
-Multi-platform full-stack showcase (Android / iOS / macOS / Flutter / MiniProgram + Spring) built with Human Architecture + AI LLMs.
-
-
-
 # <Project Name> · Cross-Platform Full-Stack Showcase
 
 <p align="center">
