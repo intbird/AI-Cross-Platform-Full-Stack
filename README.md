@@ -1,4 +1,4 @@
-# <Project Name> · Cross-Platform Full-Stack Showcase
+# Cross-Platform Full-Stack Showcase · AI+人工协同下的纯原生多端一致性Code Agent Harness
 
 <p align="center">
   <strong><a href="#-english">English</a></strong> · <strong><a href="#-中文">中文</a></strong>
