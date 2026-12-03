@@ -21,16 +21,16 @@
 > Real device & desktop recordings demonstrating visual consistency, native interaction feel, and shared core flows across platforms.  
 > 以下均为真实客户端运行录屏，展示多端在视觉规范、交互手感与核心链路下的一致性。
 
-▶️ **[Watch the full demo / 观看完整演示](./2026-12-02-v2version.MP4)**
+▶️ **[Watch the full demo / 观看完整演示](./assets/public/2026-12-02-v2version.MP4)**
 
 | Platform / 平台 | Tech Stack / 技术栈 | Demo / 演示 |
 | :--- | :--- | :--- |
-| **Android** | Kotlin · Jetpack Compose | [Demo Video / 演示视频](./2026-12-02-v2version.MP4) |
-| **iOS** | Swift · SwiftUI | [Demo Video / 演示视频](./2026-12-02-v2version.MP4) |
-| **macOS** | Swift 6 · SwiftUI | [Demo Video / 演示视频](./2026-12-02-v2version.MP4) |
-| **HarmonyOS** | ArkTS · ArkUI | [Demo Video / 演示视频](./2026-12-02-v2version.MP4) |
-| **Flutter** | Dart · Flutter | [Demo Video / 演示视频](./2026-12-02-v2version.MP4) |
-| **Mini Program / 小程序** | WeChat Mini Program | [Demo Video / 演示视频](./2026-12-02-v2version.MP4) |
+| **Android** | Kotlin · Jetpack Compose | [Demo Video / 演示视频](./assets/public/2026-12-02-v2version.MP4) |
+| **iOS** | Swift · SwiftUI | [Demo Video / 演示视频](./assets/public/2026-12-02-v2version.MP4) |
+| **macOS** | Swift 6 · SwiftUI | [Demo Video / 演示视频](./assets/public/2026-12-02-v2version.MP4) |
+| **HarmonyOS** | ArkTS · ArkUI | [Demo Video / 演示视频](./assets/public/2026-12-02-v2version.MP4) |
+| **Flutter** | Dart · Flutter | [Demo Video / 演示视频](./assets/public/2026-12-02-v2version.MP4) |
+| **Mini Program / 小程序** | WeChat Mini Program | [Demo Video / 演示视频](./assets/public/2026-12-02-v2version.MP4) |
 
 ---
 
@@ -41,27 +41,27 @@
 
 ### 0. 交付产物 / Deliverables
 
-![0. 多端总览](./0.png)
+![0. 多端总览](./assets/public/0.png)
 
 ### 1. 总共 8 步流程 / 8-Step Workflow
 
-![1. 总控台](./1.总控台.png)
+![1. 总控台](./assets/public/1.总控台.png)
 
 ### 2. 核心原理 / Core Principle
 
-![2. 设计工作台](./2.设计工作台.png)
+![2. 设计工作台](./assets/public/2.设计工作台.png)
 
 ### 3. 任务拆解 / Task Breakdown
 
-![3. 任务板](./3.任务板.png)
+![3. 任务板](./assets/public/3.任务板.png)
 
 ### 4. 测试平台 / Testing Platform
 
-![4. 自动化工作流](./4.自动化工作流.png)
+![4. 自动化工作流](./assets/public/4.自动化工作流.png)
 
 ### 5. 代码展示 / Code Showcase
 
-![5. 代码和产物截图](./5.代码和产物截图.png)
+![5. 代码和产物截图](./assets/public/5.代码和产物截图.png)
 
 > 还有很多很多很多，AI一定会自由发挥，人是唯一的裁判
 
