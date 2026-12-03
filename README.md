@@ -31,6 +31,21 @@
 
 ---
 
+## 🖼️ Screenshots / 界面截图
+
+> Core workbenches of the engineering workflow.  
+> 工程闭环中的核心工作台。
+
+| 1. 总控台 / Control Center | 2. 设计工作台 / Design Workbench |
+| :---: | :---: |
+| ![1. 总控台](./1.总控台.png) | ![2. 设计工作台](./2.设计工作台.png) |
+
+| 3. 任务板 / Task Board | 4. 自动化工作流 / Automated Workflow |
+| :---: | :---: |
+| ![3. 任务板](./3.任务板.png) | ![4. 自动化工作流](./4.自动化工作流.png) |
+
+---
+
 ## 🌐 English
 
 ### Overview
