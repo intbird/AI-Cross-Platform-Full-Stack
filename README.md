@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Status-In%20Progress-blue" alt="Status" />
   <img src="https://img.shields.io/badge/Built%20With-Human%20Architecture%20%2B%20AI%20LLMs-purple" alt="AI + Human" />
-  <img src="https://img.shields.io/badge/Clients-Android%20%7C%20iOS%20%7C%20macOS%20%7C%20Flutter%20%7C%20MiniProgram-black" alt="Clients" />
+  <img src="https://img.shields.io/badge/Clients-Android%20%7C%20iOS%20%7C%20macOS%20%7C%20HarmonyOS%20%7C%20Flutter%20%7C%20MiniProgram-black" alt="Clients" />
   <img src="https://img.shields.io/badge/Backend-Spring%20%2F%20Kotlin-6DB33F" alt="Backend" />
 </p>
 
@@ -21,13 +21,16 @@
 > Real device & desktop recordings demonstrating visual consistency, native interaction feel, and shared core flows across platforms.  
 > 以下均为真实客户端运行录屏，展示多端在视觉规范、交互手感与核心链路下的一致性。
 
-| Platform / 平台 | Tech Stack / 技术栈 | Demo Video / 演示视频 |
+▶️ **[Watch the full demo / 观看完整演示](./2026-12-02-v2version.MP4)**
+
+| Platform / 平台 | Tech Stack / 技术栈 | Demo / 演示 |
 | :--- | :--- | :--- |
-| **Android** | Kotlin · Jetpack Compose | <!-- Drag & drop .mp4/.mov in GitHub editor / 拖入录屏替换 --> `Coming Soon` |
-| **iOS** | Swift · SwiftUI | `Coming Soon` |
-| **macOS** | Swift 6 · SwiftUI | `Coming Soon` |
-| **Flutter** | Dart · Flutter | `Coming Soon` |
-| **Mini Program / 小程序** | WeChat Mini Program | `Coming Soon` |
+| **Android** | Kotlin · Jetpack Compose | [Demo Video / 演示视频](./2026-12-02-v2version.MP4) |
+| **iOS** | Swift · SwiftUI | [Demo Video / 演示视频](./2026-12-02-v2version.MP4) |
+| **macOS** | Swift 6 · SwiftUI | [Demo Video / 演示视频](./2026-12-02-v2version.MP4) |
+| **HarmonyOS** | ArkTS · ArkUI | [Demo Video / 演示视频](./2026-12-02-v2version.MP4) |
+| **Flutter** | Dart · Flutter | [Demo Video / 演示视频](./2026-12-02-v2version.MP4) |
+| **Mini Program / 小程序** | WeChat Mini Program | [Demo Video / 演示视频](./2026-12-02-v2version.MP4) |
 
 ---
 
@@ -35,6 +38,10 @@
 
 > Core workbenches of the engineering workflow.  
 > 工程闭环中的核心工作台。
+
+| 0. 多端总览 / Multi-Platform Overview |
+| :---: |
+| ![0. 多端总览](./0.png) |
 
 | 1. 总控台 / Control Center | 2. 设计工作台 / Design Workbench |
 | :---: | :---: |
@@ -52,7 +59,7 @@
 
 Built on a **Human Architecture + AI LLM Execution** paradigm: human engineering judgment defines the system boundaries, design contracts, and quality gates, while AI LLMs accelerate multi-platform implementation and verification across the entire stack.
 
-- **Mobile Clients**: Android (pure Jetpack Compose), iOS (SwiftUI), Flutter
+- **Mobile Clients**: Android (pure Jetpack Compose), iOS (SwiftUI), HarmonyOS (ArkTS / ArkUI), Flutter
 - **Desktop Client**: Native macOS app (Swift 6 / SwiftUI)
 - **Light App & Web**: WeChat Mini Program, Admin Console, and Engineering Docs
 - **Backend**: Modular backend services (Kotlin / Spring ecosystem + managed relational DB migrations)
@@ -79,7 +86,7 @@ Built on a **Human Architecture + AI LLM Execution** paradigm: human engineering
 ### Current Progress
 
 - [x] Multi-platform clean foundations, automated design tokens, and shared UI component baseline
-- [x] Core authentication & shell navigation flows (Android / iOS / macOS / Flutter / Mini Program)
+- [x] Core authentication & shell navigation flows (Android / iOS / macOS / HarmonyOS / Flutter / Mini Program)
 - [x] Automated cross-platform contract & consistency quality gates
 - [ ] Ongoing business modules & real-device polish
 
@@ -95,7 +102,7 @@ Feel free to open an Issue or reach out to discuss **Human + AI full-stack engin
 
 本项目基于 **AI 大模型 + 人工思想架构** 的工程范式打造：由人工主导系统边界、设计契约与质量门禁，结合 AI 大模型高效驱动全栈多端并行实现与自动化验证。
 
-- **移动端**：Android（纯 Jetpack Compose 架构）、iOS（SwiftUI）、Flutter
+- **移动端**：Android（纯 Jetpack Compose 架构）、iOS（SwiftUI）、鸿蒙 HarmonyOS（ArkTS / ArkUI）、Flutter
 - **桌面端**：macOS 原生客户端（Swift 6 / SwiftUI）
 - **轻应用与 Web**：微信小程序、管理后台与工程文档站
 - **服务端**：模块化后端服务（Kotlin / Spring 生态 + 关系型数据库迁移治理）
@@ -122,7 +129,7 @@ Feel free to open an Issue or reach out to discuss **Human + AI full-stack engin
 ### 当前进展
 
 - [x] 多端基础架构、统一设计令牌与核心公共组件底座
-- [x] 核心认证与主壳导航链路（Android / iOS / macOS / Flutter / 小程序）
+- [x] 核心认证与主壳导航链路（Android / iOS / macOS / HarmonyOS / Flutter / 小程序）
 - [x] 自动化契约校验与跨端一致性门禁体系
 - [ ] 更多核心业务模块持续打磨与真机体验优化
 
